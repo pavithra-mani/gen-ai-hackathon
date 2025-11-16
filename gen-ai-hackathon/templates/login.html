@@ -1,0 +1,144 @@
+
+Conversation opened. 1 unread message.
+
+Skip to content
+Using BMS College of Engineering Mail with screen readers
+1 of 4,490
+(no subject)
+Inbox
+Sumathi C
+	
+Attachments1:37 PM (4 minutes ago)
+	
+	
+to me
+
+ 8 Attachments  •  Scanned by Gmail
+	
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI-ception Login</title>
+    <style>
+        /* --- General Body Style --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6CC1FF, #3A8DFF);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* --- Login Container --- */
+        .login-container {
+            background-color: #ffffffcc; /* semi-transparent white */
+            padding: 50px 40px;
+            border-radius: 15px;
+            box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+            text-align: center;
+            width: 400px;
+            position: relative;
+        }
+
+        /* --- Logo / Heading --- */
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .logo img {
+            width: 50px;
+            margin-right: 10px;
+        }
+        .logo h1 {
+            font-family: 'Courier New', Courier, monospace;
+            color: #1E3A8A;
+            font-size: 32px;
+            margin: 0;
+        }
+
+        /* --- Input Fields --- */
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        input[type="text"]:focus, input[type="password"]:focus {
+            border-color: #3A8DFF;
+            outline: none;
+        }
+
+        /* --- Login Button --- */
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            background-color: #3A8DFF;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #2563EB;
+        }
+
+        /* --- Flight Images --- */
+        .decorative-flight {
+            position: absolute;
+            width: 60px;
+            top: -30px;
+            right: -30px;
+            opacity: 0.3;
+        }
+
+        .decorative-flight-left {
+            left: -30px;
+            transform: rotate(-20deg);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 500px) {
+            .login-container { width: 90%; padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- Decorative Flight Images -->
+    <img src="{{ url_for('static', filename='flight.png') }}" class="decorative-flight" alt="flight icon">
+    <img src="{{ url_for('static', filename='flight.png') }}" class="decorative-flight decorative-flight-left" alt="flight icon">
+
+    <!-- Logo / AI-ception -->
+    <div class="logo">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="AI Logo">
+        <h1>AI-ception</h1>
+    </div>
+
+    <!-- Login Form -->
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</body>
+</html>
+
+login.html
+Displaying app.py.

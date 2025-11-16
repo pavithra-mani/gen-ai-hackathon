@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Assistant</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+        input, select { width: 100%; padding: 10px; margin: 10px 0; }
+        button { padding: 10px; width: 100%; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🧭 Travel Itinerary Generator</h2>
+
+        <form action="/generate" method="POST">
+            <label>Origin</label>
+            <input type="text" name="origin" placeholder="Enter your starting city" required>
+
+            <label>Destination</label>
+            <input type="text" name="destination" placeholder="Enter destination city" required>
+
+            <label>Start Date</label>
+            <input type="date" name="start_date" required>
+
+            <label>End Date</label>
+            <input type="date" name="end_date" required>
+
+            <label>Budget (₹)</label>
+            <input type="number" name="budget" required>
+
+            <label>Travel Type</label>
+            <select name="travel_type">
+                <option value="solo">Solo</option>
+                <option value="family">Family</option>
+                <option value="kids">Kids</option>
+                <option value="elders">Elders</option>
+            </select>
+
+            <label>Need Flights?</label>
+            <select name="flights">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <button type="submit">Generate Travel Plan</button>
+        </form>
+    </div>
+</body>
+</html>
